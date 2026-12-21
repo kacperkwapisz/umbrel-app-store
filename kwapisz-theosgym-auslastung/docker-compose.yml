@@ -15,7 +15,6 @@ services:
     init: true
     restart: on-failure
     stop_grace_period: 15s
-    pull_policy: always
     environment:
       TZ: Europe/Berlin
       THEOSGYM_CLUB: "TheosGym Löcknitz"
