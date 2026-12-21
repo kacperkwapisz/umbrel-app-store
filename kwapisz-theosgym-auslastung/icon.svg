@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="TheosGym Auslastung">
+  <rect width="256" height="256" fill="#141414"/>
+  <!-- three occupancy levels: quiet, moderate, busy -->
+  <rect x="38"  y="136" width="44" height="70"  rx="10" fill="#76b82a"/>
+  <rect x="106" y="86"  width="44" height="120" rx="10" fill="#f5a623"/>
+  <rect x="174" y="36"  width="44" height="170" rx="10" fill="#e2412b"/>
+</svg>

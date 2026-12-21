@@ -1,0 +1,29 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: kwapisz-theosgym-auslastung_server_1
+      APP_PORT: 8777
+      # Open on your home LAN so the dashboard and JSON API are reachable
+      # (an AI agent can call /api, /openapi.json and /llms.txt directly).
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: ghcr.io/kacperkwapisz/theosgym-auslastung:0.1.0@sha256:7926cac22f513622a382c5cfb44627285bbcb163e354dfb3ce5f56b762d99cbf
+    user: "1000:1000"            # write to the Umbrel-owned data volume
+    init: true
+    restart: on-failure
+    stop_grace_period: 15s
+    pull_policy: always
+    environment:
+      TZ: Europe/Berlin
+      THEOSGYM_CLUB: "TheosGym Löcknitz"
+      THEOSGYM_DATA: /data/data.jsonl
+      THEOSGYM_BIND_ALL: "1"
+      # Set these to your TheosGym member-area login, then restart the app:
+      #   ~/umbrel/app-data/kwapisz-theosgym-auslastung/docker-compose.yml
+      THEOSGYM_EMAIL: ""
+      THEOSGYM_PASSWORD: ""
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
