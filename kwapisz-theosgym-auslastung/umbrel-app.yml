@@ -4,7 +4,7 @@ name: TheosGym Auslastung
 tagline: Live and historical occupancy for your TheosGym club
 icon: https://raw.githubusercontent.com/kacperkwapisz/umbrel-app-store/master/kwapisz-theosgym-auslastung/icon.svg
 category: Utilities
-version: "0.2.0"
+version: "0.3.0"
 port: 8777
 description: >-
   A standalone occupancy dashboard for a single TheosGym club. The TheosGym
@@ -23,9 +23,9 @@ description: >-
   without them — it just can't collect until they are set — and keeps serving
   accumulated history even when the server has no internet.
 releaseNotes: >-
-  Adds an all-locations overview and a switcher so you can browse any of the
-  24 clubs, and fixes the weekly heatmap, which rendered with one giant column
-  instead of an even grid.
+  Set your TheosGym login in the dashboard Settings now. It is saved on the
+  app's data volume, so it survives app updates instead of being wiped from
+  the compose file each time.
 developer: Kacper Kwapisz
 website: https://github.com/kacperkwapisz/umbrel-app-store
 submitter: kwapisz

@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/kacperkwapisz/theosgym-auslastung:0.2.0@sha256:ef4ba08c67bda7644ce5d010ad60295dd0ca769b058871b5866f5153ead118f8
+    image: ghcr.io/kacperkwapisz/theosgym-auslastung:0.3.0@sha256:750bc2d53ba29e4741a22e279cb94157a412b8079c57afc766f1d10cdd48afe4
     user: "1000:1000"            # write to the Umbrel-owned data volume
     init: true
     restart: on-failure
@@ -21,9 +21,8 @@ services:
       THEOSGYM_CLUB: "TheosGym Löcknitz"
       THEOSGYM_DATA: /data/data.jsonl
       THEOSGYM_BIND_ALL: "1"
-      # Set these to your TheosGym member-area login, then restart the app:
-      #   ~/umbrel/app-data/kwapisz-theosgym-auslastung/docker-compose.yml
-      THEOSGYM_EMAIL: ""
-      THEOSGYM_PASSWORD: ""
+      # Set your TheosGym login in the dashboard Settings after install; it is
+      # saved on the data volume below and survives updates. (Or provide
+      # THEOSGYM_EMAIL / THEOSGYM_PASSWORD here to override and lock it.)
     volumes:
       - ${APP_DATA_DIR}/data:/data
