@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/kacperkwapisz/theosgym-auslastung:0.3.0@sha256:750bc2d53ba29e4741a22e279cb94157a412b8079c57afc766f1d10cdd48afe4
+    image: ghcr.io/kacperkwapisz/theosgym-auslastung:0.4.0@sha256:6721eee6cfd247952fb80340c568cbef8f30ecedd7c8f664529f5e55de55bd29
     user: "1000:1000"            # write to the Umbrel-owned data volume
     init: true
     restart: on-failure
